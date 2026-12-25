@@ -12,6 +12,18 @@ Ce patch Français de Suzerain vous permet de profiter du jeu dans la langue de 
 
 ---
 
+## ⚠️ Suzerain 4.0.0 et plus : installation manuelle
+
+L'installeur `SuzerainTranslationInstaller.exe` contient l'ancienne version du mod, incompatible avec Suzerain 4.0.0. Pour cette version du jeu :
+
+1. **Installez** MelonLoader **0.7.2** (voir l'étape 1 ci-dessous)
+2. **Copiez** le dossier `Mods` de ce dépôt dans le dossier du jeu, en remplaçant les fichiers existants
+3. **Lancez** le jeu
+
+Le DLC The Neutral Lens et certains contenus récents ne sont pas encore traduits. Le code source du mod se trouve dans `source`.
+
+---
+
 ## 📥 Téléchargement
 
 1. Cliquez sur le bouton vert **"Code"** en haut de cette page.
